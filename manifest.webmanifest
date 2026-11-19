@@ -1,0 +1,26 @@
+{
+  "name": "香港 3D 打印工作室",
+  "short_name": "3D 打印工作室",
+  "description": "3D 打印配件、訂製設計與逆向建模。接單生產，顏色及材質自選。", 
+  "lang": "zh-HK",
+  "start_url": "index.html",
+  "scope": ".",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f6f5f2",
+  "theme_color": "#f6f5f2",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-maskable.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}

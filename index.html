@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>document.documentElement.classList.add('js-motion')</script>
+<title>香港3D打印服務 Hong Kong 3D Printing Service | 香港 3D 打印工作室</title>
+<meta name="description" content="香港本地 3D 打印服務。爆旋陀螺配件接單生產，可自選顏色及材質，最快即日發貨，順豐寄出。停產零件可逆向建模重製。">
+<meta name="theme-color" content="#f6f5f2">
+<meta name="google-site-verification" content="TPfV8fzcoErCceBKrp5vxgh3H3nwq0zkQ9S3cYdqoCA">
+<meta property="og:title" content="香港3D打印服務 Hong Kong 3D Printing Service | 香港 3D 打印工作室">
+<meta property="og:description" content="香港本地 3D 打印服務。爆旋陀螺配件接單生產，可自選顏色及材質，最快即日發貨，順豐寄出。停產零件可逆向建模重製。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="/">
+<meta property="og:image" content="/assets/products/p16.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.svg">
+<link rel="apple-touch-icon" href="assets/icon.svg">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="canonical" href="/index.html">
+<meta property="og:site_name" content="香港 3D 打印工作室">
+<meta property="og:locale" content="zh_HK">
+<link rel="stylesheet" href="css/style.css">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "香港 3D 打印工作室",
+  "alternateName": [
+    "HONG KONG 3D PRINT STUDIO",
+    "香港3D打印服務",
+    "Hong Kong 3D Printing Service"
+  ],
+  "description": "香港3D打印服務（Hong Kong 3D Printing Service）。爆旋陀螺配件接單生產，可自選顏色及材質，最快即日發貨，順豐寄出。另提供零件逆向建模、客製設計及代印服務。",
+  "areaServed": {
+    "@type": "Place",
+    "name": "香港"
+  },
+  "serviceType": [
+    "3D 打印服務",
+    "逆向建模",
+    "客製設計",
+    "Hong Kong 3D Printing Service"
+  ],
+  "currenciesAccepted": "HKD",
+  "knowsAbout": [
+    "3D 打印",
+    "逆向建模",
+    "齒輪設計",
+    "機械零件",
+    "參數化設計"
+  ],
+  "makesOffer": [
+    {
+      "@type": "Offer",
+      "name": "逆向建模",
+      "priceCurrency": "HKD",
+      "price": "500"
+    },
+    {
+      "@type": "Offer",
+      "name": "客製設計",
+      "priceCurrency": "HKD",
+      "price": "300"
+    }
+  ],
+  "telephone": "+85251048767"
+}</script>
+</head>
+<body>
+
+<!-- ==================== 導覽（由 js/layout.js 注入） ==================== -->
+<div id="siteNav"></div>
+
+<!-- ==================== Hero ==================== -->
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <div class="eyebrow"><span class="dot"></span>香港3D打印服務 · 接單生產</div>
+      <h1>爆旋陀螺配件<br><span class="hl">接單生產</span></h1>
+      <p class="lead">收納盒、發射器固定器、手把及改裝零件，全部自家生產。收到訂單才開始印，顏色與材質由你決定，香港順豐寄出。</p>
+      <div class="hero-actions">
+        <a href="products.html" class="btn btn-primary">瀏覽產品</a>
+        <a href="contact.html" class="btn">WhatsApp 查詢</a>
+      </div>
+      <dl class="hero-specs">
+        <div><dt>款式</dt><dd data-countup="18">18 款</dd></div>
+        <div><dt>售價</dt><dd data-countup="10">HK$10 起</dd></div>
+        <div><dt>訂製</dt><dd data-countup="300">HK$300 起</dd></div>
+
+      </dl>
+    </div>
+
+    <div class="hero-visual">
+      <div class="frame">
+        <div class="hero-shots">
+          <a class="shot lead" href="products.html" aria-label="瀏覽產品">
+            <img src="assets/products/p16.jpg" alt="3D 打印爆旋陀螺發射器" loading="eager">
+          </a>
+          <a class="shot" href="products.html">
+            <img src="assets/products/p05.jpg" alt="爆旋陀螺同發射器收納盒" loading="eager">
+          </a>
+          <a class="shot" href="products.html">
+            <img src="assets/products/p04.jpg" alt="爆旋陀螺 3 格層收納盒" loading="eager">
+          </a>
+        </div>
+        <span class="cm tl"></span><span class="cm tr"></span>
+        <span class="cm bl"></span><span class="cm br"></span>
+      </div>
+      <div class="visual-cap">
+        <span class="mono">18 款可選</span>
+        <span class="mono dim">自選顏色 · 最快即日發貨</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="print-stage" aria-label="3D 打印成型示意">
+  <canvas id="printBackground" aria-hidden="true"></canvas>
+  <div class="print-stage-copy"><div class="eyebrow">FROM LAYER TO LIFE</div><h2>一層一層，<br>印出你要的配件。</h2><p>畫面為打印過程示意。實際成品以你確認的款式、顏色及材質為準。</p></div>
+  <button id="printMotion" class="print-motion" type="button" aria-label="暫停背景動畫" aria-pressed="false">Ⅱ</button>
+</section>
+<!-- ==================== 購買須知 ==================== -->
+<div class="marquee">
+  <div class="marquee-track"><span>18 款配件</span><span class="sep">/</span><span>自選顏色與材質</span><span class="sep">/</span><span>全數付款後製作</span><span class="sep">/</span><span>順豐寄出</span></div>
+</div>
+
+<!-- ==================== 產品目錄 ==================== -->
+<section class="section" id="shop">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-tag"><span class="mono">01</span>產品</div>
+      <h2>產品目錄</h2>
+      <p>18 款現成款式，涵蓋收納盒、發射器配件及改裝零件。選好款式再挑顏色和材質，我們收到訂單後開始印。</p>
+      <a href="products.html" class="btn btn-sm" style="margin-top:18px">查看全部 18 款產品 →</a>
+    </div>
+
+    <div class="prod-grid" id="prodGrid" data-limit="8"></div>
+  </div>
+</section>
+
+
+
+<!-- ==================== 服務 ==================== -->
+<section class="section" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-tag"><span class="mono">02</span>服務</div>
+      <h2>服務項目</h2>
+      <p>已有模型、需要新設計，或想重製零件？按需求選擇合適的服務。</p>
+      <a href="services.html" class="btn btn-sm" style="margin-top:18px">查看服務詳情、材料及價格 →</a>
+    </div>
+
+    <div class="svc-grid">
+      <div class="svc hi">
+        <div class="icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+            <path d="M3.27 6.96L12 12.01l8.73-5.05M12 22.08V12"/>
+          </svg>
+        </div>
+        <div class="svc-no mono">SVC-01</div>
+        <h3>逆向建模</h3>
+        <p>零件損壞、停產，或原廠已不再供應。提供實物或清晰相片及尺寸，我們為你重建可列印的模型。</p>
+        <ul>
+          <li>齒輪、卡扣、外殼、機構件</li>
+          <li>有相片及尺寸就可評估</li>
+          <li>先報價，確認後才開工</li>
+        </ul>
+        <div class="price">HK$500 <small>起</small></div>
+      </div>
+
+      <div class="svc">
+        <div class="icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+          </svg>
+        </div>
+        <div class="svc-no mono">SVC-02</div>
+        <h3>客製設計</h3>
+        <p>想把一件零件裝到另一件設備上，或需要中間的轉接座。提供兩邊的尺寸或型號，我們為你設計。</p>
+        <ul>
+          <li>轉接座、支架、卡扣</li>
+          <li>按你的用途建議結構</li>
+          <li>先看設計圖，確認後才印</li>
+        </ul>
+        <div class="price">HK$300 <small>起</small></div>
+      </div>
+
+      <div class="svc">
+        <div class="icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+            <path d="M6 14h12v8H6z"/>
+          </svg>
+        </div>
+        <div class="svc-no mono">SVC-03</div>
+        <h3>代印服務</h3>
+        <p>已有現成的 STL 或 3MF 檔案，我們替你列印。PLA、PETG、ABS、TPU 四種材料可選。</p>
+        <ul>
+          <li>按件報價，多件可一併計</li>
+          <li>會先確認檔案印得好看</li>
+          <li>支撐拆除等後處理可先說明</li>
+        </ul>
+        <div class="price">按需求報價</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== 聯絡 ==================== -->
+<section class="section" id="contact">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="sec-tag"><span class="mono">03</span>聯絡</div>
+      <h2>聯絡我們</h2>
+      <p>填好下面的資料，我們會整理成一段訊息。確認無誤後按傳送，就會在 WhatsApp 打開。</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="panel">
+        <div class="row2">
+          <div class="field">
+            <label for="cName">稱呼</label>
+            <input type="text" id="cName" placeholder="陳先生 / 李小姐">
+          </div>
+          <div class="field">
+            <label for="cContact">聯絡方式</label>
+            <input type="text" id="cContact" placeholder="WhatsApp / IG / 電話">
+          </div>
+        </div>
+        <div class="field">
+          <label for="cType">服務類型</label>
+          <select id="cType">
+            <option value="購買產品（想訂購現有款式）">購買產品（想訂購現有款式）</option>
+            <option value="逆向建模（有實物或照片）">逆向建模（有實物或照片）</option>
+            <option value="客製設計（需要新零件）">客製設計（需要新零件）</option>
+            <option value="代印服務（已有 STL 檔案）">代印服務（已有 STL 檔案）</option>
+            <option value="其他 / 未確定">其他 / 未確定</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="cDesc">需求說明</label>
+          <textarea id="cDesc" placeholder="例如：想訂購收納盒 2 件，紫色、PETG；或提供需要修改的尺寸。"></textarea>
+        </div>
+        <button class="btn btn-primary" id="genBtn" style="width:100%">產生查詢訊息</button>
+        <div class="gen-msg" id="genMsg" role="status" aria-live="polite" data-i18n-skip></div>
+        <div style="display:none;margin-top:14px;gap:10px;flex-wrap:wrap" id="copyRow">
+          <a class="btn btn-primary" id="waSend" href="#" target="_blank" rel="noopener">以 WhatsApp 傳送</a>
+          <button class="btn btn-sm" id="copyBtn">複製訊息</button>
+        </div>
+      </div>
+
+      <div class="contact-side">
+        <h3>直接聯絡</h3>
+        <div class="line">
+          <span class="ic mono">WA</span>
+          <div>
+            <div>WhatsApp</div>
+            <div class="t"><a href="https://wa.me/85251048767" target="_blank" rel="noopener">+852 5104 8767</a></div>
+          </div>
+        </div>
+
+        <div class="line">
+          <span class="ic mono">ETA</span>
+          <div>
+            <div>交期</div>
+            <div class="t">急件請於查詢時說明所需日期</div>
+          </div>
+        </div>
+        <div class="line">
+          <span class="ic mono">PAY</span>
+          <div>
+            <div>付款</div>
+            <div class="t">全數付款後才開始製作</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div id="siteFooter"></div>
+
+<script src="js/seo.js"></script>
+<script src="js/content-en.js"></script>
+<script src="js/experience-en.js"></script>
+<script src="js/rewrite-en.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/products-data.js"></script>
+<script src="js/shop.js"></script>
+<script src="js/enquiry.js"></script>
+<script src="js/print-background.js"></script>
+<script src="js/motion.js"></script>
+</body>
+</html>

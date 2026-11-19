@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>document.documentElement.classList.add('js-motion')</script>
+<title>聯絡我們 | 香港3D打印服務 Hong Kong 3D Printing | 香港 3D 打印工作室</title>
+<meta name="description" content="香港 3D 打印配件、訂製及逆向建模查詢。WhatsApp +852 5104 8767。全數付款後製作，順豐寄出。">
+<meta name="theme-color" content="#f6f5f2">
+<meta property="og:title" content="聯絡我們 | 香港3D打印服務 Hong Kong 3D Printing | 香港 3D 打印工作室">
+<meta property="og:description" content="香港 3D 打印配件、訂製及逆向建模查詢。WhatsApp +852 5104 8767。全數付款後製作，順豐寄出。">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/icon.svg">
+<link rel="canonical" href="/contact.html">
+<meta property="og:url" content="/contact.html">
+<meta property="og:image" content="/assets/products/p16.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:site_name" content="香港 3D 打印工作室">
+<meta property="og:locale" content="zh_HK">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="siteNav"></div>
+
+<header class="page-hero">
+  <div class="wrap">
+    <div class="crumb"><a href="index.html">首頁</a><span>/</span>聯絡</div>
+    <div class="sec-tag"><span class="mono">06</span>Contact</div>
+    <h1>聯絡我們</h1>
+    <p>填好下面的資料，我們會整理成一段訊息。確認無誤後按傳送，就會在 WhatsApp 打開，不用自己再打一次。</p>
+  </div>
+</header>
+
+<section class="section">
+  <div class="wrap">
+    <div class="contact-grid">
+
+      <!-- 表單 -->
+      <div class="panel">
+        <h3><span class="n">1</span>告訴我們你的需求</h3>
+
+        <div class="row2">
+          <div class="field">
+            <label for="cName">稱呼</label>
+            <input type="text" id="cName" placeholder="陳先生 / 李小姐">
+          </div>
+          <div class="field">
+            <label for="cContact">你的 WhatsApp</label>
+            <input type="text" id="cContact" placeholder="9123 4567">
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="cType">服務類型</label>
+          <select id="cType">
+            <option value="購買產品（想訂購現有款式）">購買產品（想訂購現有款式）</option>
+            <option value="逆向建模（有實物或照片）">逆向建模（有實物或照片）</option>
+            <option value="客製設計（需要新零件）">客製設計（需要新零件）</option>
+            <option value="代印服務（已有 STL 檔案）">代印服務（已有 STL 檔案）</option>
+            <option value="其他 / 未確定">其他 / 未確定</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="cDesc">需求說明</label>
+          <textarea id="cDesc" placeholder="例如：想訂購收納盒 2 件，紫色、PETG；或提供需要修改的尺寸。"></textarea>
+        </div>
+
+        <div class="field">
+          <label for="cWhen">希望完成時間</label>
+          <select id="cWhen">
+            <option value="不趕急">不趕急</option>
+            <option value="一星期內">一星期內</option>
+            <option value="急件，請盡快">急件，請盡快</option>
+          </select>
+        </div>
+
+        <button class="btn btn-primary" id="genBtn" style="width:100%">產生查詢訊息</button>
+        <div class="gen-msg" id="genMsg" role="status" aria-live="polite" data-i18n-skip></div>
+        <div style="display:none;margin-top:14px;gap:10px;flex-wrap:wrap" id="copyRow">
+          <a class="btn btn-primary" id="waSend" href="#" target="_blank" rel="noopener">以 WhatsApp 傳送</a>
+          <button class="btn btn-sm" id="copyBtn">複製訊息</button>
+        </div>
+        <div class="hint">
+          有相片的話，在 WhatsApp 直接傳給我們就可以。
+        </div>
+      </div>
+
+      <!-- 側欄 -->
+      <div>
+        <div class="panel">
+          <h3><span class="n">2</span>直接聯絡</h3>
+          <div class="contact-side" style="border:none;padding:0;background:none">
+            <div class="line">
+              <span class="ic mono">WA</span>
+              <div>
+                <div>WhatsApp</div>
+                <div class="t" id="waText">點右下角按鈕就可以直接查詢</div>
+              </div>
+            </div>
+            <div class="line" id="igLine" style="display:none">
+              <span class="ic mono">IG</span>
+              <div>
+                <div>Instagram</div>
+                <div class="t" id="igText"></div>
+              </div>
+            </div>
+            <div class="line">
+              <span class="ic mono">ETA</span>
+              <div>
+                <div>急件安排</div>
+                <div class="t">請在訊息中說明所需日期</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h3><span class="n">3</span>付款方式</h3>
+          <p class="hint">我們會在 WhatsApp 給你訂單內容和付款方式，核對清楚才付款。這個網站不會收集你的銀行或信用卡資料。</p>
+          <div class="hint" style="margin-top:14px">
+            確認報價後付全數，我們才開始製作。
+          </div>
+        </div>
+
+        <div class="panel">
+          <h3><span class="n">4</span>交收方式</h3>
+          <p style="color:var(--dim)">一律順豐速運，可送到住宅、公司，或順豐站及智能櫃。運費和預計到貨時間會在下單前告訴你。</p>
+          <div class="hint" style="margin-top:14px">
+            告訴我們收件地區，就可以先報運費。
+          </div>
+        </div>
+
+        <div class="panel">
+          <h3><span class="n">5</span>查詢方式</h3>
+          <p style="font-size:13.5px;color:var(--dim);margin:0" id="hoursText">WhatsApp 24 小時都可以傳訊息過來，我們看到會回覆。</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="cta-band">
+  <div class="wrap">
+    <div>
+      <h2>不想填表？</h2>
+      <p>直接 WhatsApp 傳相片給我們就可以。</p>
+    </div>
+    <div style="display:flex;gap:12px;flex-wrap:wrap">
+      <a href="products.html" class="btn btn-primary">瀏覽產品</a>
+      <a href="faq.html" class="btn">看常見問題</a>
+    </div>
+  </div>
+</div>
+
+<div id="siteFooter"></div>
+
+<script src="js/seo.js"></script>
+<script src="js/content-en.js"></script>
+<script src="js/experience-en.js"></script>
+<script src="js/rewrite-en.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/enquiry.js"></script>
+<script src="js/motion.js"></script>
+</body>
+</html>
