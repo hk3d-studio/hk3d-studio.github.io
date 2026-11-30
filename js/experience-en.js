@@ -39,7 +39,7 @@ window.EXPERIENCE_EN = {
   '瀏覽產品': 'Browse Products',
   '款式': 'Styles', '售價': 'From', '訂製': 'Custom',
   '18 款': '18 styles', '18 款可選': '18 styles', '18 款配件': '18 styles',
-  'HK$10 起': 'From HK$10', 'HK$300 起': 'From HK$300',
+  'HK$10 起': 'From HK$10', '另行報價': 'Quoted separately',
   '自選顏色 · 最快即日發貨': 'Choose your colour · Same-day dispatch may be possible',
   '自選顏色與材質': 'Choose colour and material',
   '全數付款後製作': 'Made after full payment',

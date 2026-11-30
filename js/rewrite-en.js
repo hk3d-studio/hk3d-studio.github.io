@@ -1,5 +1,28 @@
 /* English copy for the rewritten pages. Loaded before i18n.js and merged there. */
 window.REWRITE_EN = {
+  '帶檔代印 $50 起單；要改尺寸、刻名或整返壞件都做得。全部接單先印，自選顏色材質，做好順豐寄出。': "File-based printing from HK$50. Resizing, engraving or remaking a broken part — we do it all. Made to order, choose your colour and material, shipped by SF Express.",
+  '逆向建模': "Reverse engineering",
+  '訂製設計': "Custom design",
+  '帶檔代印': "File-based printing",
+  '服務同報價': "Services & Pricing",
+  '無檔都幫你做': "No file? We can design it",
+  '有檔就直接印': "Print from your file",
+  '有檔就直接印 · 無檔都幫你做': "Print from your file · We design it too",
+  "全部接單先印，無庫存。基本色唔加錢；急件記得預先講所需日期。有機會當天寄出，但要視乎排期，「當天發貨」唔等於當天送到。": "Everything is made to order with no stock. Standard colours cost no extra; let us know early if you have a deadline. Same-day dispatch may be possible depending on the queue, but dispatch is not the same as delivery.",
+  "順豐寄出，住宅、公司、順豐站或智能櫃都得。運費同預計到貨時間會預先講清楚。": "Shipped via SF Express to homes, offices, SF stations or lockers. Delivery cost and estimated arrival are confirmed in advance.",
+  "全部訂單都要全數付款後先開工。確認報價同付款資料，核對清楚先付款。": "All orders require full payment before production. Check the quote and payment details carefully before paying.",
+  "碳纖 + 玻纖 PETG": "Carbon + glass fibre PETG",
+  "夠用、入門高性能": "Good value entry-level performance",
+  "如果想要更耐磨、耐熱或者防曬，可以揀高性能材料。注意：高性能材料目前只有黑色。": "For better wear, heat or UV resistance, choose a high-performance material. Note: these are currently available in black only.",
+  "高性能材料（只有黑色）": "High-performance materials (black only)",
+  "現成款唔啻用？可以改尺寸、加刻字，或者由零設計。我哋先睇下得唔得，再報價；設計圖確認後先開印。": "Need something different? We can resize, engrave or design from scratch. We check feasibility first, then quote; printing starts only after you approve the design.",
+  "把零件相片、尺寸同用途畀我哋，先睇下能唔能重建。要睇實物的話再約交收。報價確認後付全數先開工。": "Send us photos, dimensions and how the part is used, and we will check if it can be rebuilt. If we need to see the part itself we will arrange a handover. Production starts after the quote is confirmed and paid in full.",
+  "全數付款後開工 · 順豐寄出": "Full payment before production · Shipped via SF Express",
+  "高性能碳纖／玻纖可選": "High-performance carbon / glass fibre available",
+  "訂製 · 逆向另行報價": "Custom & reverse engineering quoted separately",
+  "帶檔代印 $50 起單": "File-based printing from HK$50",
+  "自選顏色 · 順豐寄出": "Choose your colour · Shipped via SF Express",
+  "帶檔代印 $50 起單；要改尺寸、刻名或整返壞件都做得。全部接單先印，自選顏色材質，做好順豐寄出。": "File-based printing from HK$50. Need a resize, engraving or a part remade? We do that too. Everything is made to order with your choice of colour and material, then shipped via SF Express.",
   /* ---- 首頁 ---- */
   '收納盒、發射器固定器、手把及改裝零件，全部自家生產。收到訂單才開始印，顏色與材質由你決定，香港順豐寄出。':
     'Storage cases, launcher holders, grips and mod parts, all made in-house. We print only after you order, and you choose the colour and material. Shipped from Hong Kong by SF Express.',
@@ -36,8 +59,8 @@ window.REWRITE_EN = {
     'These are 3D-printed parts, so the surface shows layer lines and differs from factory injection moulding. Fit and surface finish vary by style, so tell us how you will use it before ordering. Photos show the style only; the colour and material you confirm on the order apply.',
 
   /* ---- 服務 ---- */
-  '三項服務：逆向建模、客製設計、代印。訂製類 HK$300 起，逆向建模 HK$500 起，實際價錢視乎尺寸、結構和數量。':
-    'Three services: reverse engineering, custom design and printing. Custom design starts at HK$300 and reverse engineering at HK$500; the actual price depends on size, structure and quantity.',
+  '帶檔代印 $50 起單；訂製同逆向要睇過尺寸、結構同數量先報價。自選顏色材質，全部接單先印，做好順豐寄出。':
+    'File-based printing from HK$50. Custom design and reverse engineering are quoted after we check the size, structure and quantity. Choose your own colour and material; everything is made to order and shipped via SF Express.',
   '買不到的零件，可以重製': 'Parts you cannot buy, we can remake',
   '把零件相片、尺寸和用途給我們，先評估能不能重建。需要看實物的話，我們再約交收方式。':
     'Send us photos, dimensions and what the part does, and we will assess whether it can be rebuilt. If we need to see the actual part, we will arrange handover separately.',
@@ -90,8 +113,8 @@ window.REWRITE_EN = {
   '在盒面刻上名字、隊名或簡單圖案。給我們文字和位置，我們評估後報價。':
     'Engrave a name, team name or simple graphic on the case. Send us the text and position, and we will assess and quote.',
   '簡單圖案': 'Simple graphic',
-  '由草圖、相片或口頭需求開始，我們為你設計。全新設計 HK$300 起，逆向建模 HK$500 起。':
-    'Start from a sketch, a photo, or just a description, and we design it. New designs from HK$300, reverse engineering from HK$500.',
+  '由草圖、相片或口頭需求開始，我們為你設計。帶檔代印 $50 起單，訂製／逆向另行報價。':
+    'Start from a sketch, a photo, or just a description, and we design it. File-based printing from HK$50; custom work quoted separately.',
   '訂製是怎樣走的': 'How custom work runs',
   '訂製比買現貨多一步：要先確認設計圖。':
     'Custom work has one extra step compared with buying a ready style: you approve a design first.',
@@ -127,8 +150,8 @@ window.REWRITE_EN = {
     'No. We do not hold bulk stock. Every piece is printed after your order comes in, which is why you can choose the colour and material.',
   '不算。顏色和材質屬標準選項，照標價計，不需額外加錢。要改尺寸或加刻字才算訂製，需要先評估。':
     'No. Colour and material are standard options at the listed price, with no extra charge. Resizing or adding lettering counts as custom work and needs assessment first.',
-  '商品本身已有標價，直接照價。訂製和逆向建模則視乎尺寸、結構、材料及數量：全新設計 HK$300 起，逆向建模 HK$500 起。把相片或尺寸發給我們，會給你一個實價。':
-    'Products carry a listed price, so you pay that. Custom work and reverse engineering depend on size, structure, material and quantity: new designs from HK$300, reverse engineering from HK$500. Send us a photo or dimensions and we will give you a firm price.',
+  '商品本身已有標價，直接照價。訂製和逆向建模則視乎尺寸、結構、材料及數量：帶檔代印 $50 起單；訂製同逆向另行報價。把相片或尺寸發給我們，會給你一個實價。':
+    'File-based printing starts at HK$50. Custom work and reverse engineering are quoted separately depending on size, structure, material and quantity. Send us a photo or dimensions and we will give you a firm price.',
   '需要。確認報價後付全數，我們才開始製作。因為是接單生產，材料一開就收不回成本，所以不設訂金安排。':
     'Yes. We start only after you confirm the quote and pay in full. Because everything is made to order, once material is used it cannot be recovered, so we do not take deposits.',
   '我們會在 WhatsApp 給你訂單內容和付款方式，核對清楚才付款。這個網站不會收集你的銀行或信用卡資料。':
@@ -173,8 +196,8 @@ window.REWRITE_EN = {
   '為什麼做重製零件': 'Why we remake parts',
   '很多東西壞了，其實只是壞一件小零件，但原廠已經停產，或者根本不單獨賣。整件丟掉很浪費，買新的也不便宜。':
     'When something breaks, often only a small part has failed, yet the manufacturer has discontinued it or never sold it separately. Throwing the whole thing away is wasteful, and replacing it is not cheap either.',
-  '我們的做法是：你提供實物或相片加尺寸，我們用程式重新建立模型，再印出來。逆向建模 HK$500 起，度身訂造 HK$300 起。':
-    'So we rebuild it. You give us the part, or photos with dimensions, and we model it programmatically and print it. Reverse engineering from HK$500, custom design from HK$300.',
+  '我們的做法是：你提供實物或相片加尺寸，我們用程式重新建立模型，再印出來。帶檔代印 $50 起單；逆向同訂製另行報價。':
+    'So we rebuild it. You give us the part, or photos with dimensions, and we model it programmatically and print it. File-based printing from HK$50; custom work quoted separately.',
   '有些話要先說': 'A few things to say upfront',
   '3D 打印和原廠射出成型是兩種工藝，做出來不會一模一樣：表面會有層紋，強度亦有方向性。':
     '3D printing and factory injection moulding are different processes, so the result will not be identical: the surface shows layer lines, and strength is directional.',
@@ -226,8 +249,8 @@ window.REWRITE_EN = {
     'We offer 18 products, all made to order. Colour and material are chosen from the options listed for that product.',
   '顏色與材質屬標準選項，不另收費。改尺寸、刻字及全新設計屬訂製，需先評估及報價。':
     'Colour and material are standard options at no extra charge. Resizing, lettering and new designs count as custom work and need assessment and a quote.',
-  '全新設計 HK$300 起，逆向建模 HK$500 起。標示的起價並非固定收費，實際金額視乎尺寸、結構、材料及數量。':
-    'New designs from HK$300 and reverse engineering from HK$500. These starting prices are not fixed fees; the actual amount depends on size, structure, material and quantity.',
+  '帶檔代印 $50 起單；訂製同逆向另行報價，實際金額視乎尺寸、結構、材料及數量。':
+    'File-based printing from HK$50. Custom design and reverse engineering are quoted separately; the actual amount depends on size, structure, material and quantity.',
   '下單前請核對商品、選項、數量及報價。如需更改需求，請先聯絡我們重新確認。':
     'Before ordering, check the product, options, quantity and quote. If your requirements change, contact us to confirm again.',
   '所有訂單須於確認報價並付清全數後，方開始製作。':

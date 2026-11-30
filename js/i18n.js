@@ -206,7 +206,7 @@
     '順豐速運': 'SF Express',
     '免費': 'Free', '免費報價': 'Free Quote',
     '18 款': '18 styles', '18 件': '18 items', '18 款可選': '18 styles',
-    'HK$10 起': 'From HK$10', 'HK$500 起': 'From HK$500', 'HK$300 起': 'From HK$300',
+    'HK$10 起': 'From HK$10', '另行報價': 'Quoted separately',
     '18 款現貨': '18 styles',
     '全部 18': 'All 18',
     '需求說明，可以 提供相片、提供尺寸、提供 STL。這步免費，不合做我都會直接講。': 'Provide photos, dimensions or STL. This step is free — if it is not something we can do, we will say so directly.',
