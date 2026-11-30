@@ -1,5 +1,14 @@
 /* English copy for the rewritten pages. Loaded before i18n.js and merged there. */
 window.REWRITE_EN = {
+  '全數付款後開工 · 順豐寄出／黃竹坑交收': "Full payment before production · SF Express / Wong Chuk Hang handover",
+  '順豐速運，可送到住宅、公司，或順豐站及智能櫃；亦可約黃竹坑地鐵站不出閘交收，慳返運費。運費按順豐收費，會在下單前告訴你。': 'SF Express to homes, offices, SF stations or lockers; or arrange a handover at Wong Chuk Hang MTR station (inside the gate) to save on delivery. Delivery is charged by SF and confirmed before ordering.',
+  '順豐速運，可送到住宅、公司，或順豐站及智能櫃；亦可約黃竹坑地鐵站不出閘交收，慳返運費。運費和預計到貨時間會在下單前告訴你。': 'SF Express to homes, offices, SF stations or lockers; or arrange a handover at Wong Chuk Hang MTR station (inside the gate) to save on delivery. Costs and estimated arrival are confirmed before ordering.',
+  '或黃竹坑地鐵站不出閘交收': 'or handover at Wong Chuk Hang MTR station (inside the gate)',
+  '配送／交收': 'Delivery / handover',
+  '全部接單先印，無庫存。基本色唔加錢；可約黃竹坑地鐵站不出閘交收，慳返運費；急件記得預先講所需日期。有機會當天寄出，但要視乎排期，「當天發貨」唔等於當天送到。': 'Made to order with no stock. Standard colours cost no extra; you can arrange a handover at Wong Chuk Hang MTR station (inside the gate) to save on delivery. Let us know early if you have a deadline. Same-day dispatch may be possible, but dispatch is not the same as delivery.',
+  '順豐寄出，住宅、公司、順豐站或智能櫃都得；亦可約黃竹坑地鐵站不出閘交收，慳返運費。運費同預計到貨時間會預先講清楚。': 'Shipped via SF Express to homes, offices, SF stations or lockers; or arrange a handover at Wong Chuk Hang MTR station (inside the gate) to save on delivery. Costs and estimated arrival are confirmed in advance.',
+  '完成後寄出／交收': 'Dispatch / handover',
+  '帶檔代印 $50 起單；訂製同逆向要睇過尺寸、結構同數量先報價。自選顏色材質，全部接單先印，做好順豐寄出，亦可約黃竹坑地鐵站不出閘交收。': 'File-based printing from HK$50. Custom and reverse engineering are quoted after we check size, structure and quantity. Made to order with your choice of colour and material; shipped by SF Express, or arrange a handover at Wong Chuk Hang MTR station (inside the gate).',
   '帶檔代印 $50 起單；要改尺寸、刻名或整返壞件都做得。全部接單先印，自選顏色材質，做好順豐寄出。': "File-based printing from HK$50. Resizing, engraving or remaking a broken part — we do it all. Made to order, choose your colour and material, shipped by SF Express.",
   '逆向建模': "Reverse engineering",
   '訂製設計': "Custom design",
