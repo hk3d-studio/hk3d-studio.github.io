@@ -48,5 +48,5 @@
 
   setLink('canonical', url);
   setMeta('og:url', url);
-  setMeta('og:image', origin + '/assets/products/p16.jpg');
+  setMeta('og:image', origin + '/assets/og-preview.jpg');
 })();
