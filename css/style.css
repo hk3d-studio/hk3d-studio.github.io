@@ -461,5 +461,5 @@ body.modal-open { overflow: hidden; }
 .lang-cycle svg { opacity: .85; }
 .lang-cycle-m { margin: 12px 0; width: 100%; justify-content: center; }
 
-.brand img{width:38px;height:38px;border-radius:50%;object-fit:cover;display:block}
+.brand img{width:48px;height:48px;border-radius:50%;object-fit:cover;display:block}
 

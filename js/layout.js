@@ -37,7 +37,7 @@
   ];
 
   var BRAND_SVG =
-    '<img src="assets/icon-round.png" alt="HK3D" style="width:38px;height:38px;border-radius:50%;object-fit:cover">';
+    '<img src="assets/icon-round.png" alt="HK3D" style="width:48px;height:48px;border-radius:50%;object-fit:cover">';
 
   // Official WhatsApp logo (filled)
   var WA_SVG =
