@@ -132,7 +132,7 @@ html[lang="en"] .brand-txt em { display: none; }
 /* ---- Print stage ---- */
 .print-stage {
   position: relative; isolation: isolate; overflow: hidden; margin: 0 auto;
-  border-radius: 28px; height: 340px; background: linear-gradient(135deg, #12161f, #0e1218);
+  border-radius: 28px; height: 430px; background: linear-gradient(135deg, #12161f, #0e1218);
   color: #fff; max-width: 1200px; border: 1px solid var(--line);
   box-shadow: 0 30px 60px rgba(0,0,0,.35);
 }
@@ -142,7 +142,7 @@ html[lang="en"] .brand-txt em { display: none; }
   background: linear-gradient(90deg, rgba(11,13,18,.85), rgba(11,13,18,.2) 60%, transparent);
   pointer-events: none;
 }
-.print-stage-copy { position: relative; z-index: 2; padding: 70px 50px; max-width: 420px; }
+.print-stage-copy { position: relative; z-index: 2; padding: 0 50px; max-width: 420px; height: 100%; display: flex; flex-direction: column; justify-content: center; }
 .print-stage-copy h2 { font-size: 34px; margin: 8px 0 16px; }
 .print-stage-copy p { font-size: 14px; color: #b8c4e0; }
 .print-stage-copy .eyebrow { color: var(--acid); }
@@ -386,7 +386,9 @@ body.modal-open { overflow: hidden; }
   .spec-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
   .footer-grid { grid-template-columns: 1fr 1fr; }
   .print-stage { margin: 0 24px; }
-  .print-stage-copy { max-width: 360px; padding: 60px 32px; }
+  .print-stage { height: 520px; }
+  .print-stage-copy { max-width: 100%; padding: 40px 32px; height: auto; display: block; }
+  .print-stage::after { background: linear-gradient(180deg, rgba(11,13,18,.7), transparent 55%); }
 }
 @media (max-width: 640px) {
   .nav-inner { height: 64px; padding: 0 18px; }
@@ -418,8 +420,8 @@ body.modal-open { overflow: hidden; }
   .spec-grid { gap: 12px; }
   .sg { padding: 16px; }
   .v { font-size: 18px; }
-  .print-stage { margin: 0 18px; height: 380px; border-radius: 20px; }
-  .print-stage-copy { padding: 32px 22px; max-width: 100%; }
+  .print-stage { margin: 0 18px; height: 500px; border-radius: 20px; }
+  .print-stage-copy { padding: 32px 22px; max-width: 100%; height: auto; display: block; }
   .print-stage-copy h2 { font-size: 28px; }
   .print-stage::after { background: linear-gradient(180deg, #0b0d12, transparent 70%); }
   .modal { padding: 12px; }
