@@ -37,8 +37,10 @@
   ];
 
   var BRAND_SVG =
-    '<svg viewBox="0 0 32 32" aria-hidden="true">' +
-      '<path d="M5 10L16 4l11 6v12l-11 6-11-6zM5 10l11 6 11-6M16 16v12" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>' +
+    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+      '<path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/>' +
+      '<path d="m3.3 7 8.7 5 8.7-5"/>' +
+      '<path d="M12 22V12"/>' +
     '</svg>';
 
   function currentFile() {
@@ -156,7 +158,7 @@
       '<div class="fabs">' +
         '<button class="fab fab-top" id="fabTop" aria-label="回去頂部" hidden>' +
           '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" ' +
-            'stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>' +
+            'stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg>' +
         '</button>' +
         '<a class="fab fab-wa" href="' + wa + '"' +
           (SHOP.whatsapp ? ' target="_blank" rel="noopener"' : '') +
