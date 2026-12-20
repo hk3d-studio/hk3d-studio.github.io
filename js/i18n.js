@@ -342,9 +342,14 @@
     });
 
     // 更新切換器狀態
-    var btns = document.querySelectorAll('[data-lang]');
-    Array.prototype.forEach.call(btns, function (b) {
-      b.classList.toggle('on', b.getAttribute('data-lang') === lang);
+    var labels = { 'zh-HK': '繁', 'zh-CN': '简', 'en': 'EN' };
+    var btns = document.querySelectorAll('.lang-cycle .lang-label');
+    Array.prototype.forEach.call(btns, function (el) {
+      el.textContent = labels[lang] || '繁';
+    });
+    var cycles = document.querySelectorAll('.lang-cycle');
+    Array.prototype.forEach.call(cycles, function (el) {
+      el.setAttribute('data-current', lang);
     });
   }
 
@@ -359,10 +364,13 @@
     apply(saved);
 
     document.addEventListener('click', function (e) {
-      var b = e.target.closest && e.target.closest('[data-lang]');
-      if (!b) return;
+      var cycle = e.target.closest && e.target.closest('.lang-cycle');
+      if (!cycle) return;
       e.preventDefault();
-      apply(b.getAttribute('data-lang'));
+      var order = ['zh-HK', 'zh-CN', 'en'];
+      var idx = order.indexOf(cur);
+      var next = order[(idx + 1) % order.length];
+      apply(next);
     });
   }
 

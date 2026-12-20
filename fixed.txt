@@ -1,0 +1,6 @@
+FIXED
+- 播放/停止掣：更新為最新 Lucide play / circle-stop SVG (js/print-background.js, index.html)
+- 全站按鈕及聯絡區塊加入 Lucide 圖示 (message-circle, printer, pen-tool, box, clock, credit-card 等)
+- 導覽及浮動 WhatsApp 使用 Lucide message-circle
+- 服務項目圖示同步最新 Lucide 路徑
+- 常見問題分類加入對應圖示

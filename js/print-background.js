@@ -71,7 +71,11 @@
   function state() {
     button.setAttribute('aria-pressed',String(paused));
     button.setAttribute('aria-label',paused?'播放背景動畫':'暫停背景動畫');
-    button.textContent=paused?'▷':'Ⅱ';
+    /* Lucide play / pause */
+    var svgOpen = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">';
+    button.innerHTML = paused
+      ? svgOpen + '<path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"/></svg>'
+      : svgOpen + '<rect x="14" y="3" width="5" height="18" rx="1"/><rect x="5" y="3" width="5" height="18" rx="1"/></svg>';
     canvas.dataset.paused=String(paused);
     if (paused && frame) {cancelAnimationFrame(frame);frame=0;}
     last=0;schedule();

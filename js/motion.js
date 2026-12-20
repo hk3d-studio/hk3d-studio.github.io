@@ -12,7 +12,7 @@
 
   var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* 滾入淡現目標清單（此清單為唯一來源） */
+  /* 滾入淡現目標清單（此清單為唯一來源） — devv2 enhanced */
   var REVEAL_SEL = [
     '.sec-head',
     '.page-hero .wrap > *',
@@ -58,7 +58,7 @@
           idx++;
         }
       }
-      if (seen > 0) delay = Math.min(seen * 55, 330);
+      if (seen > 0) delay = Math.min(seen * 70, 420);
     }
     el.style.transitionDelay = delay + 'ms';
     el.classList.add('in');
