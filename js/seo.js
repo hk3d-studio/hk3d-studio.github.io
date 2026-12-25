@@ -46,7 +46,15 @@
     } catch (e) { /* 非法结构化资料保留原文供检查。 */ }
   });
 
-  setLink('canonical', url);
-  setMeta('og:url', url);
-  setMeta('og:image', origin + '/assets/og-preview.jpg');
+  // 如果頁面已經寫死咗正式域嘅絕對 canonical / og:url / og:image，就唔好覆寫
+  // （避免喺預覽域或本地渲染時，把 canonical 改錯域，分散權重）
+  function isOfficial(href) {
+    return typeof href === 'string' && href.indexOf('https://hk3d-studio.github.io') === 0;
+  }
+  var curCanon = document.querySelector('link[rel="canonical"]');
+  var curOgUrl = document.querySelector('meta[property="og:url"]');
+  var curOgImg = document.querySelector('meta[property="og:image"]');
+  if (!curCanon || !isOfficial(curCanon.getAttribute('href'))) setLink('canonical', url);
+  if (!curOgUrl || !isOfficial(curOgUrl.getAttribute('content'))) setMeta('og:url', url);
+  if (!curOgImg || !isOfficial(curOgImg.getAttribute('content'))) setMeta('og:image', origin + '/assets/og-preview.jpg');
 })();

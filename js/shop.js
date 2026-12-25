@@ -26,7 +26,7 @@
     return '' +
       '<button class="prod" type="button" data-id="' + p.id + '" data-cat="' + p.c + '">' +
         '<div class="prod-img">' +
-          '<img src="assets/products/' + p.id + '.jpg" alt="' + p.n + '" loading="lazy">' +
+          '<img src="assets/products/' + p.id + '.jpg" alt="' + p.n + '｜香港 3D 打印" loading="lazy" width="420" height="400">' +
         '</div>' +
         '<div class="prod-body">' +
           '<div class="prod-cat">' + cat + '</div>' +
