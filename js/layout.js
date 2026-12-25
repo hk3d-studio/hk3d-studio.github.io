@@ -171,16 +171,72 @@
   }
 
   /* ---------------- 注入 ---------------- */
+  /* 靜態外殼（SEO）已經有 <nav> / <footer> / 浮動按鈕 → 唔好重複注入，
+     只補齊 nav 入面動態嘅部分（語言切換、手機選單）同綁行為。 */
+  function enhanceStatic() {
+    var nav = document.querySelector('nav.nav');
+    if (nav) {
+      var right = nav.querySelector('.nav-right');
+      if (right && !right.querySelector('.lang-cycle')) {
+        var lb = document.createElement('button');
+        lb.type = 'button';
+        lb.className = 'lang-cycle';
+        lb.id = 'langCycle';
+        lb.setAttribute('aria-label', '切換語言');
+        lb.innerHTML = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" ' +
+          'stroke-linecap="round" stroke-linejoin="round"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/>' +
+          '<path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg>' +
+          '<span class="lang-label">繁</span>';
+        right.insertBefore(lb, right.firstChild);
+      }
+      if (right && !right.querySelector('.nav-burger')) {
+        var burger = document.createElement('button');
+        burger.className = 'nav-burger';
+        burger.id = 'navBurger';
+        burger.type = 'button';
+        burger.setAttribute('aria-label', '開啟選單');
+        burger.setAttribute('aria-expanded', 'false');
+        burger.innerHTML = '<span></span><span></span><span></span>';
+        right.appendChild(burger);
+      }
+      if (!nav.querySelector('.nav-mobile')) {
+        var mob = document.createElement('div');
+        mob.className = 'nav-mobile';
+        mob.id = 'navMobile';
+        mob.hidden = true;
+        var html = '';
+        Array.prototype.forEach.call(nav.querySelectorAll('.nav-links a'), function (a) {
+          html += '<a href="' + a.getAttribute('href') + '"' +
+            (a.classList.contains('on') ? ' class="on"' : '') + '>' + a.textContent + '</a>';
+        });
+        html += '<button type="button" class="lang-cycle lang-cycle-m" id="langCycleM" aria-label="切換語言">' +
+          '<span class="lang-label">繁</span></button>' +
+          '<a href="contact.html" class="nm-cta">WhatsApp 查詢</a>';
+        mob.innerHTML = html;
+        nav.appendChild(mob);
+      }
+    }
+    if (!document.querySelector('.fabs')) {
+      document.body.insertAdjacentHTML('beforeend', fabHTML());
+    }
+  }
+
   function inject() {
-    var navSlot = document.getElementById('siteNav');
-    if (navSlot) navSlot.outerHTML = navHTML();
-    else document.body.insertAdjacentHTML('afterbegin', navHTML());
+    var hasStatic = !!(document.querySelector('nav.nav') && document.querySelector('footer.footer'));
 
-    var footSlot = document.getElementById('siteFooter');
-    if (footSlot) footSlot.outerHTML = footerHTML();
-    else document.body.insertAdjacentHTML('beforeend', footerHTML());
+    if (hasStatic) {
+      enhanceStatic();
+    } else {
+      var navSlot = document.getElementById('siteNav');
+      if (navSlot) navSlot.outerHTML = navHTML();
+      else document.body.insertAdjacentHTML('afterbegin', navHTML());
 
-    document.body.insertAdjacentHTML('beforeend', fabHTML());
+      var footSlot = document.getElementById('siteFooter');
+      if (footSlot) footSlot.outerHTML = footerHTML();
+      else document.body.insertAdjacentHTML('beforeend', footerHTML());
+
+      document.body.insertAdjacentHTML('beforeend', fabHTML());
+    }
 
     // 手機選單
     var burger = document.getElementById('navBurger');

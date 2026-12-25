@@ -1,0 +1,22 @@
+# 香港 3D 打印工作室 Hong Kong 3D Print Studio
+
+> 香港本地 3D 打印服務：帶檔代印（STL / 3MF）$50 起單，訂製設計及逆向建模另行報價。
+
+## 服務
+- 帶檔代印（STL / 3MF）：$50 起單，基本材料 PLA / PETG / ABS / TPU，基本色唔加錢 - https://hk3d-studio.github.io/services.html
+- 訂製設計：轉接座、支架、卡扣、改尺寸、刻字 - https://hk3d-studio.github.io/services.html
+- 逆向建模：零件損壞、停產、原廠停供時，按實物或相片重建 - https://hk3d-studio.github.io/services.html
+- 高性能材料（只有黑色）：碳纖 PLA +30%、碳纖 PETG +38%、玻纖 ASA +60%、碳纖 + 玻纖 PETG +80% - https://hk3d-studio.github.io/services.html
+
+## 做法
+- 全部接單先印，無庫存
+- 全數付款後開工；急件請預先講
+- 順豐寄出（住宅／公司／順豐站／智能櫃）
+- 可約黃竹坑地鐵站不出閘交收，慳運費
+
+## 常見問題
+- https://hk3d-studio.github.io/faq.html
+
+## 聯絡
+- WhatsApp：+852 5104 8767
+- 網站：https://hk3d-studio.github.io/
